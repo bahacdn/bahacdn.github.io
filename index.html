@@ -154,8 +154,10 @@ ol.rules li::marker{font-family:var(--f-mono);color:var(--accent)}
 /* contact */
 .contact{display:grid;gap:14px;max-width:640px}
 .contact-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-.contact-row .k{font-family:var(--f-mono);font-size:.72rem;color:var(--muted);text-transform:uppercase;width:84px}
-.contact-row .val{flex:1;min-width:0;overflow-wrap:anywhere;user-select:all}
+.contact-row .k{font-family:var(--f-mono);font-size:.72rem;color:var(--muted);text-transform:uppercase;width:104px}
+.contact-row .val{flex:1;min-width:0;overflow-wrap:anywhere}
+#email{user-select:all}
+@media (max-width:520px){.contact-row .k{width:100%}}
 .copy{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:6px 12px;font-size:.82rem;cursor:pointer;font-family:var(--f-body)}
 footer{padding-block:30px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 /* case studies */
@@ -773,7 +775,7 @@ ORDER  BY year;</code></pre>
         <div class="contact-row"><span class="k">LinkedIn</span><a class="val" href="https://www.linkedin.com/in/bahaeldin-ali-7b91a3449/" target="_blank" rel="noopener">linkedin.com/in/bahaeldin-ali</a></div>
         <div class="contact-row"><span class="k">Tableau</span><a class="val" href="https://public.tableau.com/app/profile/bahaeldin.ali4975" target="_blank" rel="noopener">public.tableau.com/app/profile/bahaeldin.ali4975</a></div>
         <div class="contact-row"><span class="k">GitHub</span><a class="val" href="https://github.com/bahacdn" target="_blank" rel="noopener">github.com/bahacdn</a></div>
-        <div class="contact-row"><span class="k">BahaWorks</span><a class="val" href="https://github.com/BahaWorks" target="_blank" rel="noopener">github.com/BahaWorks</a></div>
+        <div class="contact-row"><span class="k">Web projects</span><span class="val"><a href="https://github.com/BahaWorks" target="_blank" rel="noopener">github.com/BahaWorks</a> (<a href="https://maplesteps.ca" target="_blank" rel="noopener">maplesteps.ca</a>)</span></div>
         <div class="contact-row"><span class="k">CV</span><span class="val">Two-page PDF</span><a class="btn ghost" href="Bahaeldin_Ali_CV.pdf" target="_blank" rel="noopener">Download CV</a></div>
       </div>
     </div>
