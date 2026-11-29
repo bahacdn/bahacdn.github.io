@@ -92,6 +92,11 @@ section{padding-block:56px;border-top:1px solid var(--line)}
 .chip.bad{background:var(--bad-soft);color:var(--bad)}
 .chip.good{background:var(--good-soft);color:var(--good)}
 .chip.plain{background:transparent;border-color:var(--line);color:var(--muted)}
+.proj{align-content:start}
+.proj p{font-size:.94rem}
+.proj .dialects{margin-top:0}
+.proj .links{font-size:.9rem;font-weight:600}
+.note a,.small a{color:var(--accent)}
 
 /* samples */
 .note{font-size:.85rem;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:8px;padding:10px 14px;margin-bottom:26px}
@@ -201,6 +206,7 @@ table.data tr.idx td{background:var(--accent-soft);font-weight:600}
       <a href="#about">About</a>
       <a href="#samples">AI work samples</a>
       <a href="#analytics">Data projects</a>
+      <a href="#projects">Web projects</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
@@ -251,7 +257,7 @@ table.data tr.idx td{background:var(--accent-soft);font-weight:600}
         <p>Since 2017 I have worked as an independent consultant in data analysis and English–Arabic translation. In 2024 I completed Google certificates in Data Analytics, Business Intelligence, Python and AI Essentials.</p>
         <p>AI training brings these together: careful rules, consistent judgment, clear written reasoning, and native command of Arabic.</p>
         <div class="dialects" aria-label="Arabic varieties I evaluate">
-          <span class="chip">MSA</span><span class="chip">Sudanese</span><span class="chip">Egyptian</span><span class="chip">Gulf (Saudi, Emirati, Kuwaiti, Qatari)</span><span class="chip">Levantine</span><span class="chip">Iraqi</span><span class="chip">Yemeni</span>
+          <span class="chip">MSA</span><span class="chip">Sudanese</span><span class="chip">Egyptian</span><span class="chip">Gulf (Saudi, Emirati, Kuwaiti, Qatari)</span><span class="chip">Levantine</span><span class="chip">Iraqi</span>
         </div>
       </div>
     </div>
@@ -264,7 +270,7 @@ table.data tr.idx td{background:var(--accent-soft);font-weight:600}
         <h2>How I evaluate, label and write Arabic data</h2>
         <p class="lead">Six tasks that mirror real AI training projects: rating model answers, labeling dialects and sentiment, checking translations, writing ideal responses, and following written guidelines.</p>
       </div>
-      <p class="note">These are portfolio demonstrations I wrote myself to show my method. They are not client data.</p>
+      <p class="note">These are portfolio demonstrations I wrote myself to show my method. They are not client data. The same samples are available as JSONL and CSV training data, with schemas and the full guideline, on <a href="https://github.com/bahacdn/arabic-annotation-samples" target="_blank" rel="noopener">GitHub</a>.</p>
 
       <div class="tabs" role="tablist" aria-label="Work samples">
         <button class="tab" role="tab" id="t-eval" aria-controls="p-eval" aria-selected="true">Response evaluation</button>
@@ -318,7 +324,7 @@ table.data tr.idx td{background:var(--accent-soft);font-weight:600}
       <div class="panel" role="tabpanel" id="p-dialect" aria-labelledby="t-dialect" hidden>
         <div class="panel-head">
           <h3>Dialect identification</h3>
-          <p>The same sentence, “I want to go to the pharmacy now,” in seven varieties. Each label is backed by the words that identify it.</p>
+          <p>The same sentence, “I want to go to the pharmacy now,” in six varieties. Each label is backed by the words that identify it.</p>
         </div>
         <div class="table-wrap">
           <table>
@@ -330,7 +336,6 @@ table.data tr.idx td{background:var(--accent-soft);font-weight:600}
               <tr><td class="ar" lang="ar">أبغى أروح الصيدلية الحين</td><td><span class="chip">GULF</span></td><td>أبغى (want), الحين (now)</td></tr>
               <tr><td class="ar" lang="ar">بدي روح ع الصيدلية هلق</td><td><span class="chip">LEVANTINE</span></td><td>بدي (want), هلق (now), ع (to)</td></tr>
               <tr><td class="ar" lang="ar">أريد أروح للصيدلية هسه</td><td><span class="chip">IRAQI</span></td><td>هسه (now), أريد + أروح without أن</td></tr>
-              <tr><td class="ar" lang="ar">أشتي أروح الصيدلية ذلحين</td><td><span class="chip">YEMENI</span></td><td>أشتي (want), ذلحين (now)</td></tr>
               <tr><td class="ar" lang="ar">وين الصيدلية؟</td><td><span class="chip warn">AMBIGUOUS</span></td><td>وين is shared by Gulf, Levantine, Iraqi and Sudanese. Too short to decide, so I flag it instead of guessing.</td></tr>
             </tbody>
           </table>
@@ -447,6 +452,7 @@ table.data tr.idx td{background:var(--accent-soft);font-weight:600}
         <p class="eyebrow">Data analysis projects</p>
         <h2>Data analysis case studies</h2>
         <p class="lead">Two end-to-end analyses of real public datasets, each taking a business question through data cleaning and analysis to clear recommendations. Plus a procurement dashboard based on my fleet work.</p>
+        <p class="small">Full Python and SQL code, data and charts: <a href="https://github.com/bahacdn/data-analysis-case-studies" target="_blank" rel="noopener">github.com/bahacdn/data-analysis-case-studies</a></p>
       </div>
 
       <div class="tabs" role="tablist" aria-label="Data analysis projects">
@@ -638,6 +644,30 @@ ORDER  BY year;</code></pre>
           <p style="color:var(--muted);font-size:.85rem">USD thousands · total 1,258</p>
           <div class="bars" id="bars" role="img" aria-label="Annual parts spend by category: Tires 412, Engine and drivetrain 356, Brakes 188, Filters and fluids 141, Electrical 97, Body and cab 64 thousand US dollars"></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Web projects</p>
+        <h2>Multilingual sites I built and run</h2>
+        <p class="lead">Fast, accessible static sites in English and Arabic, published under BahaWorks.</p>
+      </div>
+      <div class="grid-2">
+        <article class="box proj">
+          <h3>Maple Steps</h3>
+          <p>A free guide for newcomers to Canada in six languages: English, French, Arabic, Chinese, Hindi and Persian, with right-to-left layouts for Arabic and Persian.</p>
+          <div class="dialects"><span class="chip plain">Python</span><span class="chip plain">Static site</span><span class="chip plain">6 languages</span></div>
+          <p class="links"><a href="https://maplesteps.ca" target="_blank" rel="noopener">maplesteps.ca</a> · <a href="https://github.com/BahaWorks/maplesteps" target="_blank" rel="noopener">Code</a></p>
+        </article>
+        <article class="box proj">
+          <h3>Lamha · <span lang="ar">لمحة</span></h3>
+          <p>A bilingual Sudan news aggregator. It collects headlines from news, official and sports sources, groups reports of the same story, and rebuilds itself automatically every few hours with no database.</p>
+          <div class="dialects"><span class="chip plain">JavaScript</span><span class="chip plain">GitHub Actions</span><span class="chip plain">Arabic + English</span></div>
+          <p class="links"><a href="https://github.com/BahaWorks/lamha" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </article>
       </div>
     </div>
   </section>
